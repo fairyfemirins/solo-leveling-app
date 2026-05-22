@@ -1,0 +1,28 @@
+{% extends "base.html" %}
+
+{% block content %}
+    <h1>Welcome to the Solo Leveling App</h1>
+    <p>Level up your life by completing daily tasks and earning skill points.</p>
+    
+    <div class="row mt-4">
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Your Tasks</h5>
+                    <p class="card-text">Complete tasks to earn points for your skill tree.</p>
+                    <a href="{{ url_for('main.tasks') }}" class="btn btn-primary">View Tasks</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="col-md-6">
+            <div class="card">
+                <div class="card-body">
+                    <h5 class="card-title">Your Skill Tree</h5>
+                    <p class="card-text">Allocate points to level up your skills.</p>
+                    <a href="{{ url_for('main.skill_tree') }}" class="btn btn-primary">View Skill Tree</a>
+                </div>
+            </div>
+        </div>
+    </div>
+{% endblock %}
